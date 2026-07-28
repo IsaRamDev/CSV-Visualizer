@@ -114,7 +114,7 @@ export default function App() {
 
             {/* Chart / Table */}
             {tab === 'chart' ? (
-              <div className="flex-1 min-h-[420px] animate-slide-up">
+              <div className="flex-1 min-h-[420px] flex flex-col animate-slide-up">
                 <ChartPanel
                   data={csvData}
                   xCol={xCol}

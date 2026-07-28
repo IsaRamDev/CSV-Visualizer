@@ -78,7 +78,7 @@ export default function ChartPanel({ data, xCol, yCol, chartType, onChartType, c
   const canRender  = hasData && xOk && yOk
 
   return (
-    <div className="bg-white border border-slate-100 rounded-2xl shadow-sm flex flex-col overflow-hidden h-full">
+    <div className="bg-white border border-slate-100 rounded-2xl shadow-sm flex flex-col overflow-hidden flex-1 min-h-0">
       {/* Toolbar */}
       <div className="flex items-center justify-between px-4 py-3 border-b border-slate-100 flex-shrink-0">
         <div className="flex items-center gap-1 bg-slate-50 rounded-lg p-0.5">
