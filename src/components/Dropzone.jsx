@@ -44,7 +44,7 @@ export default function Dropzone({ onFile, onSample }) {
       </div>
 
       {/* Sample data button */}
-      <div className="mt-5 flex items-center gap-3">
+      <div className="mt-5 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center">
         <span className="text-sm text-slate-400">No file? Try the</span>
         <button
           onClick={onSample}
